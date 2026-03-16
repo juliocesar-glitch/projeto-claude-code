@@ -1,22 +1,22 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Este arquivo fornece orientações ao Claude Code (claude.ai/code) ao trabalhar com o código neste repositório.
 
-## Project Overview
+## Visão Geral do Projeto
 
-_Describe the project here._
+_Descreva o projeto aqui._
 
-## Commands
+## Comandos
 
-_Add build, lint, test, and dev commands here as the project grows._
+_Adicione os comandos de build, lint, teste e desenvolvimento aqui conforme o projeto crescer._
 
-## Architecture
+## Arquitetura
 
-_Document key architectural decisions and structure here._
+_Documente as principais decisões arquiteturais e a estrutura do projeto aqui._
 
 ## Git Workflow
 
-After every code change, always run:
+Após toda alteração de código, sempre execute:
 
 ```bash
 git add .
@@ -24,4 +24,4 @@ git commit -m "descrição clara da alteração"
 git push
 ```
 
-This keeps the remote repository always up to date.
+Isso mantém o repositório remoto sempre atualizado.
